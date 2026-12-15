@@ -48,8 +48,6 @@ digital experiences.
 - Iterative development
 - Version control
 
-## Application Preview
-
 ### Prototype Disclaimer
 
 The following screenshots represent an AI-assisted
