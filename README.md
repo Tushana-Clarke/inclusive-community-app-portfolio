@@ -15,39 +15,6 @@ this project translates real-world accessibility challenges
 into functional software requirements and inclusive
 digital experiences.
 
-## Engineering Objectives
-
-- Accessible and intuitive interface design
-- Dynamic event discovery and search filtering
-- Reusable frontend and backend components
-- Cross-platform application development
-- Privacy-conscious software architecture
-- Scalable application infrastructure
-- Automated testing and CI/CD
-
-## Technical Stack
-
-| Development Stage | Technologies |
-|---|---|
-| Initial Prototype | React, JavaScript, Base44 |
-| Current Development | Python, Git, VS Code |
-| Planned Frontend | TypeScript, React Native, Expo |
-| Planned Backend | FastAPI, REST APIs, PostgreSQL |
-| Planned DevOps | Docker, GitHub Actions, CI/CD |
-| Planned Testing | pytest |
-| Planned Cloud Infrastructure | AWS |
-
-## Development Approach
-
-- Requirements analysis
-- AI-assisted software development
-- Prompt engineering
-- Rapid prototyping
-- User-centered design
-- Debugging and functional testing
-- Iterative development
-- Version control
-
 ### Prototype Disclaimer
 
 The following screenshots represent an AI-assisted
@@ -109,6 +76,39 @@ and interactive interface components.
        width="280" alt="Gathering creation form">
 </p>
 
+## Engineering Objectives
+
+- Accessible and intuitive interface design
+- Dynamic event discovery and search filtering
+- Reusable frontend and backend components
+- Cross-platform application development
+- Privacy-conscious software architecture
+- Scalable application infrastructure
+- Automated testing and CI/CD
+
+## Technical Stack
+
+| Development Stage | Technologies |
+|---|---|
+| Initial Prototype | React, JavaScript, Base44 |
+| Current Development | Python, Git, VS Code |
+| Planned Frontend | TypeScript, React Native, Expo |
+| Planned Backend | FastAPI, REST APIs, PostgreSQL |
+| Planned DevOps | Docker, GitHub Actions, CI/CD |
+| Planned Testing | pytest |
+| Planned Cloud Infrastructure | AWS |
+
+## Development Approach
+
+- Requirements analysis
+- AI-assisted software development
+- Prompt engineering
+- Rapid prototyping
+- User-centered design
+- Debugging and functional testing
+- Iterative development
+- Version control
+
 ## Development Roadmap
 
 - [x] Requirements analysis and initial concept
@@ -116,7 +116,7 @@ and interactive interface components.
 - [x] Initial user interface design
 - [x] Local Git repository initialization
 - [x] Python event filtering module
-- [x] Automated functional testing
+- [ ] Automated functional testing
 - [ ] FastAPI REST API development
 - [ ] PostgreSQL database integration
 - [ ] Docker containerization
